@@ -1,7 +1,7 @@
-# Problem: N-Queens II (count solutions)
+# Problem: N-Queens II
 # Source: https://leetcode.com/problems/n-queens-ii/
-# Difficulty: Hard
-# Topic: Recursion, Backtracking
+# Topic: Backtracking, Bit Manipulation
+# Time Complexity: O(N!)
 #
 # Goal:
 # Count how many ways N queens can be placed on an N x N chessboard
@@ -115,4 +115,3 @@ def totalNQueens(n):
         return count
 
     return backtrack(0, 0, 0)
-
